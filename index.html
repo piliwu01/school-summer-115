@@ -218,6 +218,42 @@ h3[id="000"] {
   text-align: center;
 }
 
+.directory-heading {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  width: 100%;
+  margin: 24px 0 14px;
+  padding: 14px 18px;
+  border: 1px solid rgba(255, 255, 255, .82);
+  border-radius: 18px;
+  color: #365e52;
+  box-shadow: 0 10px 28px rgba(80, 111, 102, .12);
+  font-size: clamp(21px, 2.7vw, 30px);
+  line-height: 1.35;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+
+.directory-heading--teacher {
+  background: linear-gradient(120deg, #bfe8d5, #dff4e9 70%, #f7fff9);
+}
+
+.directory-heading--class {
+  background: linear-gradient(120deg, #fff1b8, #ffe3bd 64%, #ffd0bf);
+}
+
+.directory-heading__icon {
+  display: inline-grid;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .68);
+  font-size: 22px;
+}
+
 .search-target-highlight {
   animation: search-target-pulse 2.4s ease-out;
   outline: 4px solid rgba(255, 207, 92, .78);
@@ -303,6 +339,13 @@ tr:target, td:target { scroll-margin-top: 16px; }
   .timetable-search { padding: 14px; border-radius: 18px; }
   .timetable-search__results { right: 14px; left: 14px; }
   #timetable-search-input { font-size: 16px; }
+  .directory-heading {
+    margin-top: 18px;
+    padding: 12px 14px;
+    border-radius: 15px;
+    font-size: 21px;
+  }
+  .directory-heading__icon { width: 34px; height: 34px; font-size: 20px; }
   body > div { overflow-x: auto; overscroll-behavior-inline: contain; }
   table { width: max-content !important; min-width: 900px; }
   p { min-width: min(900px, 100%); }
@@ -345,6 +388,12 @@ tr:target, td:target { scroll-margin-top: 16px; }
 
 <div>
 <p>操作:1 &nbsp; 點 &#9650 &nbsp; 回目錄  &nbsp;&nbsp; 。 2 點[目錄]師或班：查課表。3 點[課表]某節師或班：查對應師或班課表。 註:R代課 X請假 C調課 J跨週   製作日期:115年7月27日 </p>
+
+<h2 class="directory-heading directory-heading--teacher">
+  <span class="directory-heading__icon" aria-hidden="true">師</span>
+  <span>教師課表</span>
+</h2>
+
 <table border=2 align=left width=60% bgcolor=white cellspacing=0 cellpadding=6>
 <tr>
 <td style='background-color:#fffdf8'><a href=#t0001>101&nbsp; 江昆峰</a></td>
@@ -602,6 +651,12 @@ tr:target, td:target { scroll-margin-top: 16px; }
  &nbsp; <br>
 </div>
 <div>
+
+<h2 class="directory-heading directory-heading--class">
+  <span class="directory-heading__icon" aria-hidden="true">班</span>
+  <span>班級課表</span>
+</h2>
+
 <table border=2 align=left width=60% bgcolor=white cellspacing=0 cellpadding=6>
 <tr>
 <td style='background-color:#edf0ee'><a href=#s0001>101</a></td>
